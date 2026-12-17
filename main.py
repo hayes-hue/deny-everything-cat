@@ -330,8 +330,8 @@ def draw():
         cv.circle(exx + 25, 343, 10, WHITE)
         cv.circle(exx + 6, 366, 5, WHITE)
     # raised eyebrows
-    cv.arc(316, 330, 58, 34, math.radians(200), math.radians(330), 10, INK)
-    cv.arc(478, 330, 58, 34, math.radians(210), math.radians(340), 10, INK)
+    cv.arc(316, 322, 58, 30, math.radians(205), math.radians(335), 10, INK)
+    cv.arc(478, 322, 58, 30, math.radians(205), math.radians(335), 10, INK)
     # nose + small "o" mouth
     cv.polygon([(372, 442), (422, 442), (397, 470)], PINK)
     cv.ellipse(397, 502, 17, 22, INK)
@@ -343,10 +343,10 @@ def draw():
     # blush
     cv.ellipse(252, 466, 34, 20, PINK, alpha=120)
     cv.ellipse(542, 466, 34, 20, PINK, alpha=120)
-    # sweat drop of guilt
-    cv.polygon([(632, 96), (610, 144), (654, 144)], BLUE)
-    cv.circle(632, 146, 23, BLUE)
-    cv.circle(624, 138, 7, WHITE)
+    # sweat drop of guilt, clear of the screen text
+    cv.polygon([(118, 232), (94, 286), (142, 286)], BLUE)
+    cv.circle(118, 288, 25, BLUE)
+    cv.circle(109, 280, 8, WHITE)
     # paw planted on ENTER (drawn last, on top of the key)
     cv.ellipse(806, 842, 96, 30, GLOW, alpha=90)  # pressed-key glow
     outlined_ellipse(cv, 806, 822, 76, 48, CREAM, ow=6)
